@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.duckdb
+data/*.wal
+.streamlit/
+AGENTS.md
+.freebuff/
